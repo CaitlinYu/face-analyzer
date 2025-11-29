@@ -1,0 +1,984 @@
+{
+    "issues": {
+        "dark_circles": {
+            "name": "黑眼圈",
+            "subtypes": {
+                "pigmented": {
+                    "description": "眼周肌肤色素沉着，呈现褐色或深咖啡色。",
+                    "skincare": {
+                        "steps": [
+                            "温和清洁",
+                            "眼部防晒",
+                            "使用美白眼霜"
+                        ],
+                        "ingredients": [
+                            "维生素C",
+                            "烟酰胺",
+                            "视黄醇"
+                        ],
+                        "lifestyle": [
+                            "减少揉眼",
+                            "注意防晒"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "photon_rejuvenation",
+                        "picosecond_laser"
+                    ]
+                },
+                "vascular": {
+                    "description": "眼周微血管血流滞留，呈现青紫色。",
+                    "skincare": {
+                        "steps": [
+                            "热敷促进循环",
+                            "使用含咖啡因眼霜"
+                        ],
+                        "ingredients": [
+                            "咖啡因",
+                            "维生素K"
+                        ],
+                        "lifestyle": [
+                            "避免熬夜",
+                            "改善鼻炎"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "dye_laser"
+                    ]
+                },
+                "structural": {
+                    "description": "泪沟凹陷或眼袋阴影形成的视觉黑眼圈。",
+                    "skincare": {
+                        "steps": [
+                            "保湿充盈",
+                            "无法单纯通过护肤品完全改善"
+                        ],
+                        "ingredients": [
+                            "玻尿酸",
+                            "胜肽"
+                        ],
+                        "lifestyle": [
+                            "避免水肿"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "tear_trough_filler",
+                        "rf_tightening"
+                    ]
+                },
+                "mixed": {
+                    "description": "多种类型混合存在，通常表现为色素沉着伴随结构性阴影。",
+                    "skincare": {
+                        "steps": [
+                            "综合护理",
+                            "分区抗衰"
+                        ],
+                        "ingredients": [
+                            "综合成分"
+                        ],
+                        "lifestyle": [
+                            "规律作息"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "photon_rejuvenation",
+                        "tear_trough_filler"
+                    ]
+                }
+            }
+        },
+        "jawline_definition": {
+            "name": "下颌线清晰度",
+            "subtypes": {
+                "default": {
+                    "description": "下颌线条边缘模糊，可能伴有轻微脂肪堆积或皮肤松弛。",
+                    "skincare": {
+                        "steps": [
+                            "每日按摩提拉",
+                            "使用紧致颈霜"
+                        ],
+                        "ingredients": [
+                            "胜肽",
+                            "A醇",
+                            "咖啡因"
+                        ],
+                        "lifestyle": [
+                            "保持正确体态",
+                            "避免长时间低头"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "hifu",
+                        "rf_tightening",
+                        "jawline_filler"
+                    ]
+                }
+            }
+        },
+        "nasolabial_folds": {
+            "name": "法令纹深度",
+            "subtypes": {
+                "default": {
+                    "description": "鼻翼两侧延伸至嘴角的纹路，静态时可见。",
+                    "skincare": {
+                        "steps": [
+                            "局部抗皱精华",
+                            "避免侧睡压迫"
+                        ],
+                        "ingredients": [
+                            "视黄醇",
+                            "玻尿酸",
+                            "胜肽"
+                        ],
+                        "lifestyle": [
+                            "注意表情管理",
+                            "做好保湿"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "ha_filler",
+                        "rf_tightening"
+                    ]
+                }
+            }
+        },
+        "tear_trough_eye_bags": {
+            "name": "泪沟与眼袋",
+            "subtypes": {
+                "default": {
+                    "description": "眼下区域出现凹陷（泪沟）或脂肪膨出（眼袋）。",
+                    "skincare": {
+                        "steps": [
+                            "早晨冷敷消肿",
+                            "使用紧致眼霜"
+                        ],
+                        "ingredients": [
+                            "咖啡因",
+                            "EGF",
+                            "视黄醇"
+                        ],
+                        "lifestyle": [
+                            "低盐饮食",
+                            "充足睡眠"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "tear_trough_filler",
+                        "lower_blepharoplasty"
+                    ]
+                }
+            }
+        },
+        "marionette_lines": {
+            "name": "木偶纹",
+            "subtypes": {
+                "default": {
+                    "description": "嘴角向下延伸的纹路，易显老态。",
+                    "skincare": {
+                        "steps": [
+                            "加强口周保湿",
+                            "提拉按摩"
+                        ],
+                        "ingredients": [
+                            "胜肽",
+                            "神经酰胺"
+                        ],
+                        "lifestyle": [
+                            "保持微笑练习",
+                            "避免抿嘴"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "ha_filler",
+                        "thread_lift"
+                    ]
+                }
+            }
+        },
+        "midface_volume": {
+            "name": "面颊饱满度/下垂",
+            "subtypes": {
+                "default": {
+                    "description": "苹果肌位置下移或面颊凹陷，面部立体感减弱。",
+                    "skincare": {
+                        "steps": [
+                            "全脸抗衰精华",
+                            "补充胶原蛋白"
+                        ],
+                        "ingredients": [
+                            "玻色因",
+                            "胜肽",
+                            "维生素C"
+                        ],
+                        "lifestyle": [
+                            "均衡饮食",
+                            "避免过度减肥"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "hifu",
+                        "thread_lift",
+                        "sculptra"
+                    ]
+                }
+            }
+        },
+        "submental_fullness": {
+            "name": "双下巴/下颌角",
+            "subtypes": {
+                "default": {
+                    "description": "颏下脂肪堆积，下颌角分界不清晰。",
+                    "skincare": {
+                        "steps": [
+                            "颈部提拉按摩",
+                            "紧致霜"
+                        ],
+                        "ingredients": [
+                            "咖啡因",
+                            "海藻提取物"
+                        ],
+                        "lifestyle": [
+                            "控制体重",
+                            "舌抵上颚练习"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "cryolipolysis",
+                        "kybella"
+                    ]
+                }
+            }
+        },
+        "facial_symmetry": {
+            "name": "面部对称性",
+            "subtypes": {
+                "default": {
+                    "description": "左右脸轮廓或五官存在轻微不对称。",
+                    "skincare": {
+                        "steps": [
+                            "无特定护肤方案",
+                            "注意咀嚼习惯"
+                        ],
+                        "ingredients": [],
+                        "lifestyle": [
+                            "双侧交替咀嚼",
+                            "仰卧睡眠"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "botox_correction",
+                        "filler_adjustment"
+                    ]
+                }
+            }
+        },
+        "enlarged_pores": {
+            "name": "毛孔粗大",
+            "subtypes": {
+                "default": {
+                    "description": "毛孔粗大，皮肤质地粗糙。",
+                    "skincare": {
+                        "steps": [
+                            "深层清洁",
+                            "定期去角质",
+                            "使用收敛水",
+                            "避免过度清洁"
+                        ],
+                        "ingredients": [
+                            "水杨酸",
+                            "烟酰胺",
+                            "视黄醇",
+                            "金缕梅"
+                        ],
+                        "lifestyle": [
+                            "控制油脂摄入",
+                            "避免熬夜",
+                            "保持清淡饮食"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "photon_rejuvenation",
+                        "rf_tightening"
+                    ]
+                }
+            }
+        },
+        "skin_texture": {
+            "name": "肤质粗糙",
+            "subtypes": {
+                "default": {
+                    "description": "皮肤质地不平滑，触感粗糙。",
+                    "skincare": {
+                        "steps": [
+                            "温和去角质",
+                            "加强保湿",
+                            "使用修复精华",
+                            "定期敷面膜"
+                        ],
+                        "ingredients": [
+                            "玻尿酸",
+                            "神经酰胺",
+                            "角鲨烷",
+                            "果酸"
+                        ],
+                        "lifestyle": [
+                            "多喝水",
+                            "充足睡眠",
+                            "避免摩擦皮肤"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "photon_rejuvenation"
+                    ]
+                }
+            }
+        },
+        "acne_marks": {
+            "name": "痘印/痘疤",
+            "subtypes": {
+                "default": {
+                    "description": "面部遗留痘印或痘疤。",
+                    "skincare": {
+                        "steps": [
+                            "使用美白精华",
+                            "定期去角质",
+                            "严格防晒",
+                            "避免挤压痘痘"
+                        ],
+                        "ingredients": [
+                            "维生素C",
+                            "烟酰胺",
+                            "壬二酸",
+                            "曲酸"
+                        ],
+                        "lifestyle": [
+                            "避免辛辣食物",
+                            "保持皮肤清洁",
+                            "不要熬夜"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "picosecond_laser",
+                        "photon_rejuvenation"
+                    ]
+                }
+            }
+        },
+        "pigmentation": {
+            "name": "色素沉着/斑点",
+            "subtypes": {
+                "default": {
+                    "description": "面部色斑，色素沉着。",
+                    "skincare": {
+                        "steps": [
+                            "严格防晒",
+                            "使用美白精华",
+                            "定期去角质",
+                            "避免日晒"
+                        ],
+                        "ingredients": [
+                            "维生素C",
+                            "烟酰胺",
+                            "熊果苷",
+                            "曲酸",
+                            "377"
+                        ],
+                        "lifestyle": [
+                            "每天涂防晒",
+                            "打伞戴帽",
+                            "  避免午后阳光"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "picosecond_laser",
+                        "photon_rejuvenation"
+                    ]
+                }
+            }
+        },
+        "uneven_skin_tone": {
+            "name": "肤色不均",
+            "subtypes": {
+                "default": {
+                    "description": "面部肤色不均匀。",
+                    "skincare": {
+                        "steps": [
+                            "全脸美白",
+                            "定期去角质",
+                            "加强保湿",
+                            "防晒"
+                        ],
+                        "ingredients": [
+                            "烟酰胺",
+                            "维生素C",
+                            "熊果苷"
+                        ],
+                        "lifestyle": [
+                            "规律作息",
+                            "防晒",
+                            "减少刺激"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "photon_rejuvenation"
+                    ]
+                }
+            }
+        },
+        "dullness": {
+            "name": "肤色暗沉",
+            "subtypes": {
+                "default": {
+                    "description": "肤色暗沉无光泽。",
+                    "skincare": {
+                        "steps": [
+                            "定期去角质",
+                            "使用提亮精华",
+                            "加强补水",
+                            "促进代谢"
+                        ],
+                        "ingredients": [
+                            "维生素C",
+                            "烟酰胺",
+                            "玻色因"
+                        ],
+                        "lifestyle": [
+                            "充足睡眠",
+                            "多运动",
+                            "多吃水果"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "photon_rejuvenation"
+                    ]
+                }
+            }
+        },
+        "crows_feet": {
+            "name": "鱼尾纹",
+            "subtypes": {
+                "default": {
+                    "description": "眼角细纹。",
+                    "skincare": {
+                        "steps": [
+                            "使用抗皱眼霜",
+                            "眼部按摩",
+                            "避免揉眼"
+                        ],
+                        "ingredients": [
+                            "视黄醇",
+                            "胜肽",
+                            "玻尿酸"
+                        ],
+                        "lifestyle": [
+                            "控制表情",
+                            "充足睡眠",
+                            "戴太阳镜"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "botox_correction",
+                        "ha_filler"
+                    ]
+                }
+            }
+        },
+        "forehead_lines": {
+            "name": "抬头纹",
+            "subtypes": {
+                "default": {
+                    "description": "额头横纹。",
+                    "skincare": {
+                        "steps": [
+                            "使用抗衰精华",
+                            "额头按摩",
+                            "减少抬眉动作"
+                        ],
+                        "ingredients": [
+                            "视黄醇",
+                            "胜肽",
+                            "玻色因"
+                        ],
+                        "lifestyle": [
+                            "控制表情习惯",
+                            "保持皮肤水润",
+                            "防晒"
+                        ]
+                    },
+                    "medical_beauty_refs": [
+                        "botox_correction",
+                        "ha_filler"
+                    ]
+                }
+            }
+        }
+    },
+    "medical_beauty_treatments": {
+        "photon_rejuvenation": {
+            "name": "光子嫩肤 (IPL)",
+            "description": "利用强脉冲光分解色素颗粒，封闭异常血管。",
+            "suitability": "色素型黑眼圈，轻度细纹。",
+            "risks": "可能出现红肿、结痂，需严格防晒。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "picosecond_laser": {
+            "name": "皮秒激光",
+            "description": "通过超短脉冲激光震碎黑色素。",
+            "suitability": "顽固色素型黑眼圈。",
+            "risks": "短期红肿，反黑风险。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "tear_trough_filler": {
+            "name": "泪沟填充",
+            "description": "注射玻尿酸或胶原蛋白填充凹陷区域。",
+            "suitability": "结构型黑眼圈（泪沟明显）。",
+            "risks": "淤青、肿胀，极少数栓塞风险。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "rf_tightening": {
+            "name": "射频紧致",
+            "description": "利用射频能量加热真皮层，促进胶原再生。",
+            "suitability": "轻度眼袋、皮肤松弛。",
+            "risks": "轻微红热感。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "dye_laser": {
+            "name": "染料激光",
+            "description": "针对血管病变，封闭扩张血管。",
+            "suitability": "血管型黑眼圈。",
+            "risks": "紫癜（瘀斑），恢复期较长。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "hifu": {
+            "name": "超声炮/HIFU",
+            "description": "高能聚焦超声波，作用于筋膜层提拉紧致。",
+            "suitability": "下颌线模糊、面部下垂。",
+            "risks": "酸胀感，操作不当可能损伤神经。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "ha_filler": {
+            "name": "玻尿酸填充",
+            "description": "补充流失容积，支撑凹陷部位。",
+            "suitability": "法令纹、木偶纹、面颊凹陷。",
+            "risks": "肿胀、淤青、血管栓塞风险。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "thread_lift": {
+            "name": "线雕提拉",
+            "description": "埋入可吸收蛋白线，物理提拉松弛组织。",
+            "suitability": "中重度面部松弛。",
+            "risks": "凹凸不平、线体外露、感染。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "jawline_filler": {
+            "name": "下颌线填充",
+            "description": "注射填充物塑造下颌线条，提升轮廓清晰度。",
+            "suitability": "下颌线模糊、轮廓不清晰。",
+            "risks": "肿胀、淤青、不对称。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "lower_blepharoplasty": {
+            "name": "下睑手术",
+            "description": "通过手术去除多余脂肪或收紧皮肤改善眼袋。",
+            "suitability": "明显眼袋、皮肤松弛。",
+            "risks": "术后恢复期长、可能影响眼部功能。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "sculptra": {
+            "name": "童颜针/Sculptra",
+            "description": "刺激胶原蛋白生成，逐步改善面部容积流失。",
+            "suitability": "面颊凹陷、中面部松弛。",
+            "risks": "需多次注射、效果渐进。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "cryolipolysis": {
+            "name": "冷冻溶脂",
+            "description": "通过低温破坏脂肪细胞，减少局部脂肪。",
+            "suitability": "双下巴、局部脂肪堆积。",
+            "risks": "轻度肿胀、暂时性麻木。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "kybella": {
+            "name": "消脂针/Kybella",
+            "description": "注射溶脂针，溶解颏下脂肪。",
+            "suitability": "轻中度双下巴。",
+            "risks": "肿胀、硬结、可能需多次注射。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "filler_adjustment": {
+            "name": "填充调整",
+            "description": "通过填充调整左右脸不对称。",
+            "suitability": "面部不对称、凹陷。",
+            "risks": "需精准操作，效果维持有限。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        },
+        "botox_correction": {
+            "name": "肉毒素调整",
+            "description": "放松过度紧张肌肉，改善动态纹或不对称。",
+            "suitability": "咬肌肥大、动态皱纹。",
+            "risks": "表情僵硬、不对称。",
+            "disclaimer": "需经专业医生面诊评估是否适合。"
+        }
+    },
+    "products": [
+        {
+            "id": "prod_001",
+            "brand_name": "SkinCeuticals",
+            "product_name": "CE Ferulic 维生素CE精华",
+            "category": "serum",
+            "targeted_issues": [
+                "dark_circles",
+                "nasolabial_folds",
+                "midface_volume",
+                "dullness",
+                "pigmentation",
+                "uneven_skin_tone"
+            ],
+            "suitable_skin_types": [
+                "dry",
+                "combination"
+            ],
+            "key_ingredients": [
+                {
+                    "name": "15% 左旋维C",
+                    "role": "抗氧化/提亮"
+                },
+                {
+                    "name": "1% 维生素E",
+                    "role": "滋润修护"
+                },
+                {
+                    "name": "0.5% 阿魏酸",
+                    "role": "协同增效"
+                }
+            ],
+            "why_matched": "针对您的面部衰老迹象，高浓度维C能有效抗氧化并促进胶原生成。",
+            "image_url": "https://via.placeholder.com/400x400/4F46E5/FFFFFF?text=SkinCeuticals+CE+Ferulic",
+            "purchase_url": "https://www.skinceuticals.com/skincare/vitamin-c-serums/c-e-ferulic-with-15-l-ascorbic-acid/S17.html",
+            "price": {
+                "value": 1490,
+                "currency": "CNY"
+            },
+            "safety_notes": "高浓度维C可能产生轻微刺痛，建议日间配合防晒使用。"
+        },
+        {
+            "id": "prod_002",
+            "brand_name": "Estée Lauder",
+            "product_name": "Advanced Night Repair 小棕瓶",
+            "category": "serum",
+            "targeted_issues": [
+                "dark_circles",
+                "nasolabial_folds",
+                "tear_trough_eye_bags",
+                "crows_feet",
+                "dullness"
+            ],
+            "suitable_skin_types": [
+                "all"
+            ],
+            "key_ingredients": [
+                {
+                    "name": "二裂酵母发酵产物",
+                    "role": "修护屏障"
+                },
+                {
+                    "name": "透明质酸",
+                    "role": "深层保湿"
+                },
+                {
+                    "name": "三肽-32",
+                    "role": "调节节律"
+                }
+            ],
+            "why_matched": "经典的夜间修护精华，适合改善因熬夜导致的黑眼圈和肌肤暗沉。",
+            "image_url": "https://via.placeholder.com/400x400/DC143C/FFFFFF?text=SK-II+RNA",
+            "purchase_url": "https://www.esteelauder.com/product/681/77491/product-catalog/skincare/repair-serum/advanced-night-repair-synchronized-multi-recovery-complex",
+            "price": {
+                "value": 900,
+                "currency": "CNY"
+            }
+        },
+        {
+            "id": "prod_003",
+            "brand_name": "La Roche-Posay",
+            "product_name": "Redermic R 视黄醇眼霜",
+            "category": "eye_cream",
+            "targeted_issues": [
+                "dark_circles",
+                "tear_trough_eye_bags",
+                "crows_feet"
+            ],
+            "suitable_skin_types": [
+                "combination",
+                "oily"
+            ],
+            "key_ingredients": [
+                {
+                    "name": "视黄醇 (A醇)",
+                    "role": "抗皱淡纹"
+                },
+                {
+                    "name": "咖啡因",
+                    "role": "消除浮肿"
+                }
+            ],
+            "why_matched": "视黄醇与咖啡因的组合，专攻眼周细纹与浮肿型眼袋。",
+            "image_url": "https://via.placeholder.com/400x400/003D7A/FFFFFF?text=La+Roche-Posay",
+            "purchase_url": "https://www.laroche-posay.us/our-products/anti-aging/anti-aging-eye-cream/redermic-r-retinol-eye-cream-3337872414039.html",
+            "price": {
+                "value": 340,
+                "currency": "CNY"
+            },
+            "safety_notes": "含视黄醇，孕期慎用，需建立耐受。"
+        },
+        {
+            "id": "prod_004",
+            "brand_name": "Kiehl's",
+            "product_name": "A醇全能新生精华",
+            "category": "serum",
+            "targeted_issues": [
+                "nasolabial_folds",
+                "jawline_definition",
+                "marionette_lines",
+                "crows_feet",
+                "forehead_lines",
+                "skin_texture"
+            ],
+            "suitable_skin_types": [
+                "all"
+            ],
+            "key_ingredients": [
+                {
+                    "name": "0.1% 真A醇",
+                    "role": "胶原再生"
+                },
+                {
+                    "name": "胜肽",
+                    "role": "紧致提拉"
+                },
+                {
+                    "name": "神经酰胺",
+                    "role": "强韧屏障"
+                }
+            ],
+            "why_matched": "温和有效的A醇配方，帮助改善法令纹与下颌线松弛。",
+            "image_url": "https://via.placeholder.com/400x400/000000/FFFFFF?text=Kiehls+Retinol",
+            "purchase_url": "https://www.kiehls.com/skincare/face-serums/micro-dose-anti-aging-retinol-serum-with-ceramides-and-peptide/KHL258.html",
+            "price": {
+                "value": 540,
+                "currency": "CNY"
+            },
+            "safety_notes": "初次使用建议隔天一次，严格防晒。"
+        },
+        {
+            "id": "prod_005",
+            "brand_name": "Olay",
+            "product_name": "ProX 紧致塑颜金纯面霜",
+            "category": "cream",
+            "targeted_issues": [
+                "nasolabial_folds",
+                "midface_volume",
+                "jawline_definition",
+                "skin_texture",
+                "dullness"
+            ],
+            "suitable_skin_types": [
+                "dry",
+                "combination"
+            ],
+            "key_ingredients": [
+                {
+                    "name": "烟酰胺",
+                    "role": "提亮紧致"
+                },
+                {
+                    "name": "胜肽复合物",
+                    "role": "抗衰老"
+                },
+                {
+                    "name": "玻尿酸",
+                    "role": "保湿"
+                }
+            ],
+            "why_matched": "高性价比的抗衰老面霜，适合改善面部松弛与下垂。",
+            "image_url": "https://via.placeholder.com/400x400/DC143C/FFFFFF?text=Olay+ProX",
+            "purchase_url": "https://www.olay.com/",
+            "price": {
+                "value": 230,
+                "currency": "CNY"
+            }
+        },
+        {
+            "id": "prod_006",
+            "brand_name": "The Ordinary",
+            "product_name": "咖啡因眼部精华 5%",
+            "category": "eye_serum",
+            "targeted_issues": [
+                "dark_circles",
+                "tear_trough_eye_bags",
+                "enlarged_pores",
+                "dullness"
+            ],
+            "suitable_skin_types": [
+                "all"
+            ],
+            "key_ingredients": [
+                {
+                    "name": "5% 咖啡因",
+                    "role": "消肿去浮肿"
+                },
+                {
+                    "name": "EGCG",
+                    "role": "抗氧化"
+                }
+            ],
+            "why_matched": "经济实惠的眼部精华，有效改善浮肿型黑眼圈。",
+            "image_url": "https://via.placeholder.com/400x400/000000/FFFFFF?text=The+Ordinary",
+            "purchase_url": "https://theordinary.com/",
+            "price": {
+                "value": 49,
+                "currency": "CNY"
+            }
+        },
+        {
+            "id": "prod_007",
+            "brand_name": "SK-II",
+            "product_name": "R.N.A. 超肌能紧致精华霜",
+            "category": "cream",
+            "targeted_issues": [
+                "nasolabial_folds",
+                "marionette_lines",
+                "midface_volume",
+                "forehead_lines",
+                "crows_feet"
+            ],
+            "suitable_skin_types": [
+                "all"
+            ],
+            "key_ingredients": [
+                {
+                    "name": "Pitera™",
+                    "role": "修护更新"
+                },
+                {
+                    "name": "紧致复合物",
+                    "role": "提升轮廓"
+                }
+            ],
+            "why_matched": "奢华抗衰老面霜，针对面部轮廓松弛问题。",
+            "image_url": "https://picsum.photos/seed/skii/400/400",
+            "purchase_url": "https://www.sk-ii.com/",
+            "price": {
+                "value": 1380,
+                "currency": "CNY"
+            }
+        },
+        {
+            "id": "prod_008",
+            "brand_name": "CeraVe",
+            "product_name": "视黄醇精华液",
+            "category": "serum",
+            "targeted_issues": [
+                "nasolabial_folds",
+                "dark_circles",
+                "midface_volume",
+                "skin_texture",
+                "acne_marks",
+                "crows_feet"
+            ],
+            "suitable_skin_types": [
+                "all"
+            ],
+            "key_ingredients": [
+                {
+                    "name": "包裹型视黄醇",
+                    "role": "温和抗衰"
+                },
+                {
+                    "name": "神经酰胺",
+                    "role": "修护屏障"
+                },
+                {
+                    "name": "烟酰胺",
+                    "role": "提亮"
+                }
+            ],
+            "why_matched": "适合A醇新手的温和配方，性价比高。",
+            "image_url": "https://via.placeholder.com/400x400/003D7A/FFFFFF?text=CeraVe+Retinol",
+            "purchase_url": "https://www.cerave.com/",
+            "price": {
+                "value": 168,
+                "currency": "CNY"
+            }
+        },
+        {
+            "id": "prod_009",
+            "brand_name": "Drunk Elephant",
+            "product_name": "C-Firma 维C精华",
+            "category": "serum",
+            "targeted_issues": [
+                "dark_circles",
+                "midface_volume",
+                "pigmentation",
+                "dullness",
+                "uneven_skin_tone"
+            ],
+            "suitable_skin_types": [
+                "all"
+            ],
+            "key_ingredients": [
+                {
+                    "name": "15% 左旋维C",
+                    "role": "抗氧化提亮"
+                },
+                {
+                    "name": "阿魏酸",
+                    "role": "增效稳定"
+                },
+                {
+                    "name": "南瓜酵素",
+                    "role": "温和焕肤"
+                }
+            ],
+            "why_matched": "强效维C精华，改善肤色暗沉与初期衰老。",
+            "image_url": "https://via.placeholder.com/400x400/FF6B6B/FFFFFF?text=Drunk+Elephant",
+            "purchase_url": "https://www.drunkelephant.com/",
+            "price": {
+                "value": 580,
+                "currency": "CNY"
+            }
+        },
+        {
+            "id": "prod_010",
+            "brand_name": "Neutrogena",
+            "product_name": "A醇抗皱紧致眼霜",
+            "category": "eye_cream",
+            "targeted_issues": [
+                "tear_trough_eye_bags",
+                "dark_circles",
+                "crows_feet",
+                "acne_marks"
+            ],
+            "suitable_skin_types": [
+                "all"
+            ],
+            "key_ingredients": [
+                {
+                    "name": "视黄醇",
+                    "role": "抗皱"
+                },
+                {
+                    "name": "透明质酸",
+                    "role": "保湿"
+                }
+            ],
+            "why_matched": "开架品牌中的A醇眼霜优选，价格亲民效果好。",
+            "image_url": "https://via.placeholder.com/400x400/0066CC/FFFFFF?text=Neutrogena",
+            "purchase_url": "https://www.neutrogena.com/",
+            "price": {
+                "value": 129,
+                "currency": "CNY"
+            }
+        }
+    ]
+}
